@@ -192,7 +192,7 @@ The Timeline Events section is the primary functioning dataset-driven feature. O
 
 ### Recovered Dissent Records Development Note
 
-The D-001 exhibit records are prototype investigation material; historical dates, founders, and locations remain undecided.
+The D-001 and D-002 exhibits contain prototype investigation material. The D-002 section is available at `#d002-investigation`, and its anonymous-operator evidence reference is `D002-B`; the records do not establish the operator's identity, motives, or allegiance. The mission-side evidence checkpoint should remain pending until this Archive update is published and the destination is verified in the deployed site.
 
 ---
 
