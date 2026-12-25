@@ -7,6 +7,7 @@ import RecordCard from './RecordCard.jsx'
 import Details from './Details.jsx'
 import TimelineEvents from './TimelineEvents' 
 import FactionLabel from './FactionLabel'
+import SanctuaryInvestigation from './SanctuaryInvestigation.jsx'
 
 const archiveCategories =[
   {id: 1, title:"Character Profiles"},
@@ -55,10 +56,10 @@ function App() {
   ]
   
   if (loading) {
-    return <p>Loading....</p>
+    return <main><p>Loading historical records…</p><SanctuaryInvestigation /></main>
   }
   if (error) {
-    return <p>Archive connection error: </p>
+    return <main><p>Archive connection error. Recovered records remain available.</p><SanctuaryInvestigation /></main>
   }
   function checkSystemStatus () {
     setStatusDisplay("Status Healthy")
@@ -132,6 +133,7 @@ function App() {
        </aside>
 
        </div>
+ <SanctuaryInvestigation />
  <section className="timeline-events">
       <TimelineEvents >
 

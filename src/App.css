@@ -720,3 +720,8 @@
     grid-template-columns: 1fr;
   }
 }
+/* Dissent investigation exhibit */
+.sanctuary-investigation { margin: 2rem auto; max-width: 72rem; padding: clamp(1rem, 3vw, 2rem); border: 1px solid #57c9d7; border-radius: 0.75rem; background: #071f2b; color: #d9f4f6; text-align: left; scroll-margin-top: 1rem; }
+.sanctuary-investigation h2, .sanctuary-investigation h3 { color: #f5ce79; }
+.sanctuary-records { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 14rem), 1fr)); gap: 1rem; }
+.sanctuary-records article { padding: 1rem; margin: 0; background: #102f40; border: 1px solid #397687; border-radius: 0.5rem; }
