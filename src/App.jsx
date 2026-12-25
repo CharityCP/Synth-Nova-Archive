@@ -1,7 +1,7 @@
 import { supabase } from "./supabaseClient"
 import './App.css'
 import ArchiveHero from './ArchiveHero.jsx'
-import { useState , useEffect } from 'react'
+import { useState } from 'react'
 import useFetchData from './useFetchData.js'
 import RecordCard from './RecordCard.jsx'
 import Details from './Details.jsx'

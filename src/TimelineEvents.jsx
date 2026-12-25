@@ -1,5 +1,3 @@
-import { Children } from "react"
-
 function TimelineEvents ({children}) {
     return (
         <section>

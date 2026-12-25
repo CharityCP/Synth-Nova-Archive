@@ -15,17 +15,20 @@ export default function SanctuaryInvestigation() {
   return (
     <section className="sanctuary-investigation" id="d001-investigation" aria-labelledby="d001-title">
       <h2 id="d001-title">Recovered Dissent Records</h2>
-      <p>Investigation D-001: examine the following records. Identify evidence of human and peaceful AI coexistence and bring its record reference back to your Mission Transmission Terminal.</p>
+      <p className="sanctuary-intro">Investigation D-001: examine the following records. Identify evidence of human and peaceful AI coexistence and bring its record reference back to your Mission Transmission Terminal.</p>
       <div className="sanctuary-records">
         {records.map(record => (
           <article key={record.id}>
             <h3>{record.title}</h3>
             <p>{record.text}</p>
-            <p>Record reference: <strong>{record.id}</strong></p>
+            <p className="record-reference">
+              <span>Record reference</span>
+              <strong className="record-id">{record.id}</strong>
+            </p>
           </article>
         ))}
       </div>
-      <p>Return to the transmission tab to submit your evidence. Records are prototype investigation material; historical dates, founders and locations remain undecided.</p>
+      <p className="sanctuary-outro">Return to the transmission tab to submit your evidence.</p>
     </section>
   )
 }

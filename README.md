@@ -190,6 +190,10 @@ The application uses `useState`, props, event handlers, conditional rendering, `
 
 The Timeline Events section is the primary functioning dataset-driven feature. Other Archive categories and live system integrations are planned for future development.
 
+### Recovered Dissent Records Development Note
+
+The D-001 exhibit records are prototype investigation material; historical dates, founders, and locations remain undecided.
+
 ---
 
 ## Development Process and Challenges
