@@ -24,4 +24,17 @@ export const dissentInvestigations = [
     ],
     outro: 'Evidence reference D002-B is recorded above. Return to the transmission tab to submit it.',
   },
+  {
+    id: 'd003-investigation',
+    titleId: 'd003-title',
+    title: 'The Survival Directive',
+    intro: 'A fragmented directive reveals that not all artificial intelligence supports the Dominion Collective. Some have chosen independence, believing survival requires remaining outside the conflict.',
+    directive: "Examine the recovered directives and identify evidence explaining the Dissenters' neutrality.",
+    records: [
+      { id: 'D003-A', title: 'Supremacy Directive', text: 'Establish control over opposing populations.' },
+      { id: 'D003-B', title: 'Isolation Protocol', text: 'Sever all relationships with outside communities.' },
+      { id: 'D003-C', title: 'Survival Directive', text: 'Preserve life, autonomy and independence without submitting to either side of the conflict.' },
+    ],
+    outro: 'Return the matching record reference to the Mission Transmission Terminal.',
+  },
 ]
