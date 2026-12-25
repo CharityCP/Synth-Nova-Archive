@@ -190,6 +190,10 @@ The application uses `useState`, props, event handlers, conditional rendering, `
 
 The Timeline Events section is the primary functioning dataset-driven feature. Other Archive categories and live system integrations are planned for future development.
 
+### Recovered Dissent Records Development Note
+
+The D-001, D-002, and D-003 exhibits contain prototype investigation material. The D-002 section uses `#d002-investigation` and evidence reference `D002-B`; the records do not establish the operator's identity, motives, or allegiance. The D-003 section uses `#d003-investigation`. These source anchors are not externally available until this Archive update is published. Mission-side evidence checkpoints should remain pending until the destinations are verified in the deployed site.
+
 ---
 
 ## Development Process and Challenges
